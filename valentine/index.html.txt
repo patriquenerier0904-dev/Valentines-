@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Kharla 💖</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background: linear-gradient(to bottom right, #ffb6c1, #ffe4e1);
+        text-align: center;
+        overflow: hidden;
+    }
+
+    h1 {
+        margin-top: 50px;
+        font-size: 3em;
+        color: #ff1493;
+    }
+
+    p {
+        font-size: 1.3em;
+        color: #444;
+        max-width: 600px;
+        margin: 20px auto;
+    }
+
+    .gallery {
+        margin: 20px;
+    }
+
+    .gallery img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .buttons {
+        margin-top: 30px;
+        position: relative;
+        height: 200px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 1.2em;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        position: absolute;
+    }
+
+    #yesBtn {
+        background-color: #ff69b4;
+        color: white;
+        left: 40%;
+    }
+
+    #noBtn {
+        background-color: #555;
+        color: white;
+        left: 55%;
+    }
+
+    #message {
+        display: none;
+        font-size: 2em;
+        color: #ff1493;
+        margin-top: 50px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Kharla 💕</h1>
+
+<p>
+From the moment you came into my life, everything became softer, brighter, and I love everything about you.  
+Even Nailong agrees you're the cutest person ever.  
+So I have a very important question for you...
+</p>
+
+<div class="gallery">
+    <img src="nailong1.gif" alt="Nailong 1">
+    <img src="nailong2.gif" alt="Nailong 2">
+    <img src="nailong3.gif" alt="Nailong 3">
+</div>
+
+<h1>Will you be my Valentine? 💖</h1>
+
+<div class="buttons">
+    <button id="yesBtn">Yes 💕</button>
+    <button id="noBtn">No 😢</button>
+</div>
+
+<div id="message">
+    YAYYYYY 💖💖💖  
+    I love you so much Kharla!!!  
+    Happy Valentine’s Day 🥰  
+    <br><br>
+    Love, Pat 💌
+</div>
+
+<script>
+let yesBtn = document.getElementById("yesBtn");
+let noBtn = document.getElementById("noBtn");
+let message = document.getElementById("message");
+
+let yesSize = 1;
+
+noBtn.addEventListener("mouseover", function() {
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+
+    yesSize += 0.2;
+    yesBtn.style.transform = "scale(" + yesSize + ")";
+
+    if (yesSize > 5) {
+        noBtn.style.display = "none";
+    }
+});
+
+yesBtn.addEventListener("click", function() {
+    document.querySelector(".buttons").style.display = "none";
+    document.getElementById("message").style.display = "block";
+});
+</script>
+
+</body>
+</html>
